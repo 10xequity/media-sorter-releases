@@ -23,7 +23,7 @@ Mac: a `install.command` is included for Apple M-series Macs, but it has not bee
 
 ## Update
 
-An installed copy offers an **Update** button when a newer release is published here. It downloads the new zip and its
+From version 0.12.1 on, an installed copy offers an **Update** button when a newer release is published here (0.12.0 can only be updated by hand, below). It downloads the new zip and its
 `SHA256SUMS`, and installs only if the checksum matches and the version is newer. The previous version is kept: run
 `update.bat --rollback` to go back. Your library, settings and exports are never touched. If you do not want the app to
 look for updates, turn on **Offline mode** in its settings.
