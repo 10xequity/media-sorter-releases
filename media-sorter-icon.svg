@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Media Sorter">
+  <rect width="64" height="64" rx="14" fill="#2f6fe4"/>
+  <rect x="12" y="10" width="32" height="26" rx="4" fill="#bcd3ff" transform="rotate(-9 28 23)"/>
+  <g transform="rotate(5 32 31)">
+    <rect x="15" y="17" width="34" height="28" rx="4" fill="#ffffff"/>
+    <circle cx="26" cy="26" r="3.5" fill="#ffb02e"/>
+    <path d="M19 45 L28 34 L34 41 L39 36 L45 45 Z" fill="#4f9d6b"/>
+  </g>
+  <circle cx="47" cy="47" r="13.5" fill="#2f6fe4"/>
+  <circle cx="47" cy="47" r="12" fill="#1fb26b"/>
+  <path d="M41 47 L45.5 51.5 L53 43" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
